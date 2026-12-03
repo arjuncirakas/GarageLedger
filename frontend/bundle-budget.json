@@ -1,0 +1,12 @@
+{
+  "budgets": [
+    {
+      "path": ".next/static/chunks/**/*.js",
+      "maxSize": "512 KB"
+    },
+    {
+      "path": ".next/static/css/**/*.css",
+      "maxSize": "100 KB"
+    }
+  ]
+}

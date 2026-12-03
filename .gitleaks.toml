@@ -1,0 +1,19 @@
+title = "GarageLedger gitleaks"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Example env templates, Next.js build artifacts, and documentation examples"
+paths = [
+  '''(.*)?\.env\.example$''',
+  '''(.*)?\.example$''',
+  '''(.*)?/\.next/.*''',
+  '''(.*)?/\.turbo/.*''',
+  '''(.*)?/coverage/.*''',
+  '''(.*)?/node_modules/.*''',
+]
+regexes = [
+  '''api\.target\.example\.com''',
+  '''Authorization: \$TOKEN_''',
+]

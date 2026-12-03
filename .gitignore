@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Environment (never commit secrets)
+**/.env
+**/.env.local
+**/.env.*.local
+.env
+.env.*
+!**/.env.example
+!.env.example
+
+# Build outputs
+dist/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Test / tooling
+playwright-report/
+test-results/
+.turbo/
+.cache/
+
+# Misc
+*.local
+*.pem
